@@ -78,7 +78,7 @@ if ($choice -eq "2") {
     }
 } else {
     # Download from GitHub release
-    $releaseUrl = "https://github.com/vikrant-project/soul-os/releases/download/v22.04.1/soul_os_rootfs.tar.gz"
+    $releaseUrl = "https://github.com/dreamagent-xyz/soul-os/releases/download/v22.04.1/soul_os_rootfs.tar.gz"
     
     Write-Host "[*] Downloading Soul OS..." -ForegroundColor Cyan
     Write-Host "    This may take several minutes depending on your connection." -ForegroundColor Gray
@@ -96,7 +96,7 @@ if ($choice -eq "2") {
 # Verify download
 if (-not (Test-Path $rootfsPath)) {
     Write-Host "[!] Download failed. Please download manually from:" -ForegroundColor Red
-    Write-Host "    https://github.com/vikrant-project/soul-os/releases" -ForegroundColor Yellow
+    Write-Host "    https://github.com/dreamagent-xyz/soul-os/releases" -ForegroundColor Yellow
     exit 1
 }
 

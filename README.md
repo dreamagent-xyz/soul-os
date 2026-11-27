@@ -46,12 +46,12 @@ A blazing-fast, beautifully designed Linux distribution built from Ubuntu 22.04 
 ### One-Line Install (PowerShell as Admin)
 
 ```powershell
-Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/vikrant-project/soul-os/main/windows_launcher/Install-SoulOS.ps1'))
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dreamagent-xyz/soul-os/main/windows_launcher/Install-SoulOS.ps1'))
 ```
 
 ### Manual Installation
 
-1. **Download** `Install-SoulOS.bat` from [Releases](https://github.com/vikrant-project/soul-os/releases)
+1. **Download** `Install-SoulOS.bat` from [Releases](https://github.com/dreamagent-xyz/soul-os/releases)
 2. **Right-click** → **Run as Administrator**
 3. **Wait** for installation to complete (~5 minutes)
 4. **Launch** Soul OS from Desktop shortcut or run `wsl -d SoulOS`
@@ -286,7 +286,7 @@ Contributions welcome! Areas where help is appreciated:
 ### Building from Source
 
 ```bash
-git clone https://github.com/vikrant-project/soul-os.git
+git clone https://github.com/dreamagent-xyz/soul-os.git
 cd soul-os
 ./scripts/build.sh
 ```
@@ -309,8 +309,8 @@ If Soul OS made your old hardware useful again, give it a ⭐!
 
 ## 📞 Support
 
-- **Issues:** [GitHub Issues](https://github.com/vikrant-project/soul-os/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/vikrant-project/soul-os/discussions)
+- **Issues:** [GitHub Issues](https://github.com/dreamagent-xyz/soul-os/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/dreamagent-xyz/soul-os/discussions)
 
 ---
 

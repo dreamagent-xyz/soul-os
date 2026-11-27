@@ -70,7 +70,7 @@ $rootfs = "$InstallPath\rootfs.tar.gz"
 # Download
 Write-Host "[*] Downloading Soul OS (1.1GB)..." -ForegroundColor Cyan
 Write-Host "    Please wait, this may take several minutes..." -ForegroundColor Gray
-$url = "https://github.com/vikrant-project/soul-os/raw/main/soul_os_rootfs.tar.gz"
+$url = "https://github.com/dreamagent-xyz/soul-os/raw/main/soul_os_rootfs.tar.gz"
 try {
     $ProgressPreference = 'SilentlyContinue'
     Invoke-WebRequest -Uri $url -OutFile $rootfs -UseBasicParsing

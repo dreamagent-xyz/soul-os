@@ -93,7 +93,7 @@ function Download-SoulOS {
         New-Item -ItemType Directory -Path $InstallPath -Force | Out-Null
     }
     
-    $rootfsUrl = "https://github.com/vikrant-project/soul-os/raw/main/soul_os_rootfs.tar.gz"
+    $rootfsUrl = "https://github.com/dreamagent-xyz/soul-os/raw/main/soul_os_rootfs.tar.gz"
     $rootfsPath = Join-Path $InstallPath "soul_os_rootfs.tar.gz"
     
     Write-Step "Downloading Soul OS (1.1GB)..." "WAIT"

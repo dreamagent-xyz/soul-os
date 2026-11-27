@@ -15,7 +15,7 @@
 2. Copy and paste:
 
 ```powershell
-Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/vikrant-project/soul-os/main/windows_launcher/Install-SoulOS.ps1'))
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/dreamagent-xyz/soul-os/main/windows_launcher/Install-SoulOS.ps1'))
 ```
 
 3. Wait for installation to complete
